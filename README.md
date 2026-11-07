@@ -9,10 +9,11 @@ builds it, and installs it system-wide.
 
 | Script               | Installs                                       |
 |----------------------|------------------------------------------------|
-| `xschem.sh`  | [xschem](https://github.com/StefanSchippers/xschem) - schematic capture / netlisting |
-| `magic.sh`   | [magic](https://github.com/RTimothyEdwards/magic) - VLSI layout tool                 |
-| `ngspice.sh` | [ngspice](https://github.com/ngspice/ngspice) - mixed-signal circuit simulator       |
-| `gaw.sh`     | [gaw](https://www.rvq.fr/php/ndl.php?id=gaw.?-.*) - Analog waveform visualizer      |
+| `xschem.sh`  | [xschem](https://github.com/StefanSchippers/xschem) - schematic capture / netlisting                  |
+| `magic.sh`   | [magic](https://github.com/RTimothyEdwards/magic) - VLSI layout tool                                  |
+| `ngspice.sh` | [ngspice](https://github.com/ngspice/ngspice) - mixed-signal circuit simulator                        |
+| `gaw.sh`     | [gaw](https://www.rvq.fr/php/ndl.php?id=gaw.?-.*) - Analog waveform visualizer                        |
+| `open-pdk.sh`| [open-pdk](https://github.com/fossi-foundation/open-pdks) - SkyWater 130nm and Global Foundries 180nm |
 
 ## Requirements
 
