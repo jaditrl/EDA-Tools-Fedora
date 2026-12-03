@@ -40,10 +40,13 @@ sky130 via `open_pdks`), since PDK generation often invokes `magic` directly.
 
 Each script is self-contained — run only the ones you need.
 
-## Notes and known fixes
+## Notes and troubleshooting 
 
 These scripts bake in fixes for a few build issues encountered on current
 Fedora releases (GCC 14/15, Tcl/Tk 9.0 as default):
+
+Issues encountered when 
+
 
 - **xschem**: Fedora 44+ ships Tcl/Tk 9.0 as the default `tcl`/`tk`, while
   xschem's Makefile links against the Tcl/Tk 8.6 ABI. The script installs the
