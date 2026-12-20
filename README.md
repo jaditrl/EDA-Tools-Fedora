@@ -19,7 +19,7 @@ builds it, and installs it system-wide.
 
 - Fedora (tested on Fedora 44)
 - `sudo` access (the scripts install packages and run `make install`)
-- Internet access to GitHub and the Fedora package repos and `git`
+- Access to GitHub and the Fedora package repos like `git`
 
 ## Usage
 Install `git` and `make`
@@ -30,8 +30,8 @@ sudo dnf install git make
 Make a script executable and run it:
 
 ```bash
-chmod +x install_xschem.sh
-./install_xschem.sh
+chmod +x xschem.sh
+./xschem.sh
 ```
 
 Repeat for whichever tools you need. There's no strict order required, but a
