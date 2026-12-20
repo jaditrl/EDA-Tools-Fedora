@@ -42,13 +42,14 @@ Each script is self-contained — run only the ones you need.
 
 ## Notes and troubleshooting 
 
-These scripts bake in fixes for a few build issues encountered on current
-Fedora releases (GCC 14/15, Tcl/Tk 9.0 as default):
+These scripts fix issues that were encountered when building some these tools on current
+Fedora releases that occurred due to the installation of GCC 14/15, Tcl/Tk 9.0 which are 
+installed as default:
 
 Issues encountered when 
 
 
-- **xschem**: Fedora 44+ ships Tcl/Tk 9.0 as the default `tcl`/`tk`, while
+- **xschem**: Tcl/Tk 9.0 as the default `tcl`/`tk`, while
   xschem's Makefile links against the Tcl/Tk 8.6 ABI. The script installs the
   `tcl8-devel`/`tk8-devel` compat headers so the headers and linked library
   match, avoiding `undefined reference to Tcl_GetBool` link errors.
