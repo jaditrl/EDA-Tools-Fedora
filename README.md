@@ -36,7 +36,7 @@ chmod +x xschem.sh
 
 Repeat for whichever tools you need. There's no strict order required, but a
 typical setup installs `magic` and `xschem` before pulling in a PDK (e.g.
-sky130 via `open_pdks`), since PDK generation often invokes `magic` directly.
+sky130 via `open-pdks`), since PDK generation often invokes `magic` directly.
 
 Each script is self-contained — run only the ones you need.
 
@@ -48,11 +48,9 @@ installed as default:
 
 Issues encountered when 
 
-
-- **xschem**: Tcl/Tk 9.0 as the default `tcl`/`tk`, while
-  xschem's Makefile links against the Tcl/Tk 8.6 ABI. The script installs the
-  `tcl8-devel`/`tk8-devel` compat headers so the headers and linked library
-  match, avoiding `undefined reference to Tcl_GetBool` link errors.
+- **xschem**: The script installs the `tcl8-devel`/`tk8-devel` compat headers
+so the headers and linked library match, avoiding `undefined reference to Tcl_GetBool`
+link that errors occures with Tcl/Tk 9.0.
 - **magic**: Modern GCC (14+) treats old K&R-style function declarations and
   incompatible-pointer-type assignments as hard errors instead of warnings.
   The script builds with `-std=gnu17 -Wno-error=incompatible-pointer-types`
