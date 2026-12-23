@@ -31,4 +31,4 @@ make CFLAGS="-std=gnu17 -Wno-error=incompatible-pointer-types -g -m64 -fPIC"
 echo "==> Installing..."
 sudo make install
 
-echo "==> Done. Try running: magic"
+echo "==> Done. Try running: ~/eda-tools/magic/./run_magic.sh"
