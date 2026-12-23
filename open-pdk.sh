@@ -13,18 +13,17 @@ set -3 #stop on first error
 cd $HOME/eda-tools
 
 echo "=> Installing build dependencies..."
-sudo dnf update
+sudo dnf install patch
 
 echo "=> Cloning open-pdks..."
 [ -d "$HOME/eda-tools/open-pdks" ] || git clone https://github.com/fossi-foundation/open-pdks.git
-cd open-pdk
+cd open-pdks
 
 echo "=> Configuring and building..."
-./configure
-make
+./configure --enable-sky130-pdk
+sudo make
 
 echo "=> Installing..."
 sudo make install
 
 echo "=> Done. Try running: xschem"
-
