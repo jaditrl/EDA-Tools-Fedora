@@ -30,4 +30,12 @@ make CFLAGS="-std=gnu17"
 echo "==> Installing..."
 sudo make install
 
-echo "==> Done. Try running: ngspice"
+echo "=> Done. To test run: "
+# make a directory called test_xschem_sky130
+echo "mkdir ~/eda-tools/test_xschem_sky130"
+# move to the newly directory
+echo "cd test_xschem_sky130"
+# create a file called xschemrc the following line
+echo "echo 'source /usr/local/pdk/sky130B/libs.tech/xschem/xschemrc' > ./xschemrc"
+# then run xschem
+echo "xschem"
