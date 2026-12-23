@@ -44,8 +44,8 @@ Each script is self-contained, so run only the ones you need.
 
 These scripts fix issues that were encountered when building some these tools on current
 Fedora releases that occurred due to the installation of GCC 14/15, Tcl/Tk 9.0 when  
-installed using the packages [tcl-devel].(https://packages.fedoraproject.org/pkgs/tcl/tcl/) 
-and [tk-devel].(https://packages.fedoraproject.org/pkgs/tk/tk/): 
+installed using the packages [tcl-devel](https://packages.fedoraproject.org/pkgs/tcl/tcl/) 
+and [tk-devel](https://packages.fedoraproject.org/pkgs/tk/tk/): 
 
 Issues encountered when 
 
