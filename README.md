@@ -38,7 +38,7 @@ Repeat for whichever tools you need. There's no strict order required, but a
 typical setup installs `magic` and `xschem` before pulling in a PDK (e.g.
 sky130 via `open-pdks`), since PDK generation often invokes `magic` directly.
 
-Each script is self-contained — run only the ones you need.
+Each script is self-contained, so run only the ones you need.
 
 ## Notes and troubleshooting 
 
