@@ -26,4 +26,5 @@ sudo make
 echo "=> Installing..."
 sudo make install
 
-echo "=> Done. Try running: xschem"
+echo "=> Done. Installing making a test file..."
+mkdir $HOME/eda-tools/
