@@ -14,7 +14,7 @@ cd $HOME/eda-tools
 
 echo "==> Installing build dependencies..."
 sudo dnf install m4 tcsh csh gcc-c++ make git \
-    libX11-devel tcl8-devel tk8-devel cairo-devel \
+    libX11-devel tcl-devel tk-devel cairo-devel \
     ncurses-devel mesa-libGLU-devel freeglut-devel mesa-libGL-devel \
     libstdc++-devel fontconfig-devel freetype-devel libXi-devel libXext-devel
 
