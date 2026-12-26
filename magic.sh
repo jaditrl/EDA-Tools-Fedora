@@ -19,7 +19,7 @@ sudo dnf install m4 tcsh csh gcc-c++ make git \
     libstdc++-devel fontconfig-devel freetype-devel libXi-devel libXext-devel
 
 echo "==> Cloning magic..."
-git clone https://github.com/RTimothyEdwards/magic.git
+[ -d "$HOME/eda-tools/magic" ] || git clone https://github.com/RTimothyEdwards/magic.git
 cd magic
 
 echo "==> Configuring..."
