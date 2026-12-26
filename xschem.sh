@@ -15,7 +15,7 @@ cd $HOME/eda-tools
 echo "==> Installing build dependencies..."
 sudo dnf install gcc-c++ git make automake flex bison \
     libX11-devel libXrender-devel libxcb-devel \
-    cairo-devel tcl8-devel tk8-devel libXpm-devel libjpeg-turbo-devel
+    cairo-devel tcl-devel tk-devel libXpm-devel libjpeg-turbo-devel
 
 echo "==> Cloning xschem..."
 [ -d "$HOME/eda-tools/xschem" ] || git clone https://github.com/StefanSchippers/xschem.git
