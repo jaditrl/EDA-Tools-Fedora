@@ -38,35 +38,7 @@ Repeat for whichever tools you need. There's no strict order required, but a
 typical setup installs `magic` and `xschem` before pulling in a PDK (e.g.
 sky130 via `open-pdks`), since PDK generation often invokes `magic` directly.
 
-Each script is self-contained, so run only the ones you need.
-
-## Notes and troubleshooting 
-
-These scripts fix issues that were encountered when building some these tools on current
-Fedora releases that occurred due to the installation of GCC 14/15, Tcl/Tk 9.0 when  
-installed using the packages `tcl-devel` and `tk-devel`: 
-
-Issues encountered when 
-
-- **xschem**: The script installs the `tcl8-devel`/`tk8-devel` compat headers
-so the headers and linked library match, avoiding `undefined reference to Tcl_GetBool`
-link that errors occures with Tcl/Tk 9.0.
-  -  Fix: run 
-  ```bash
-  sudo dnf remove tcl-devel tk-devel
-  ```
-  then 
-  ```bash
-  sudo dnf install tcl8-devel and tk8-devel
-  ```
-  
-- **magic**: Modern GCC (14+) treats old K&R-style function declarations and
-  incompatible-pointer-type assignments as hard errors instead of warnings.
-  The script builds with `-std=gnu17 -Wno-error=incompatible-pointer-types`
-  to restore the old, more permissive behavior for this older codebase.
-
-Re-running a script is safe: if the repo directory already exists, the
-script runs `git pull` instead of failing on a duplicate `git clone`.
+Each script is self-contained, so run only the ones you need, except for open-pdk.
 
 ## Alternative: install from Fedora's repos
 
