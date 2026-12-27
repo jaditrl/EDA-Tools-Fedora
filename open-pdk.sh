@@ -20,6 +20,7 @@ echo "=> Cloning open-pdks..."
 cd open-pdks
 
 echo "=> Configuring and building..."
+# Builds Sky130A and Sky130B
 ./configure --enable-sky130-pdk
 sudo make
 
