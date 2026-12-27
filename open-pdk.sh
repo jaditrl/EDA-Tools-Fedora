@@ -27,5 +27,9 @@ sudo make
 echo "=> Installing..."
 sudo make install
 
-echo "=> Done. Installing making a test file..."
-mkdir $HOME/eda-tools/
+echo "=> Done installing. Making a test file..."
+mkdir $HOME/eda-tools/test_xschem_sky130
+cd $HOME/eda-tools/test_xschem_sky130
+echo 'source /usr/local/share/pdk/sky130B/libs.tech/xschem/xschemrc' > ./xschemrc
+
+echo "=> Finished making a test file, run: xschem"
